@@ -1,0 +1,6 @@
+{
+  "name": "VoltGrid CAD — Редактор электрических щитов 2D / Isometric",
+  "description": "Интерактивный 2D и Half-3D (изометрический) редактор распределительных электрощитов с анимацией монтажа, демонтажа проводов, работы автоматики и симулятором защит.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
